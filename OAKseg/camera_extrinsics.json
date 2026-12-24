@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "camera_frame": "physical_rgb",
+  "translation_unit": "m",
+  "transform_convention": "p_v = R_vc @ p_c + t_vc_m，p_c 与 p_v 均为米制列向量",
+  "camera_axes": "RGB 相机 X 向右，Y 向下，Z 向前",
+  "vehicle_axes": "车体 X 向前，Y 向左，Z 向上",
+  "R_vc": [
+    [0, 0, 1],
+    [-1, 0, 0],
+    [0, -1, 0]
+  ],
+  "t_vc_m": [0.0, 0.0, 0.8],
+  "vehicle_reference_origin": "模板基准取水平地面上 RGB 光心正下方的点，位于车辆纵向中心线。",
+  "camera_installation": "OAK-D S2 的 RGB 光心。模板假设相机在车辆纵向中心线上，镜头水平朝车头。此原点下，修改 t_vc_m 的第三项即可调整光心离地高度。",
+  "calibration_status": "nominal_unverified",
+  "calibration_notes": "0.8 米取自此前的运行参数。原点、水平安装姿态及平移均为初始配置，待现场量测和标定。"
+}
